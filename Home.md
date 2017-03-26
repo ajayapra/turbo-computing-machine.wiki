@@ -1,2 +1,7 @@
 # Project: Egg Hunter MK1
-EE5900: Introduction to Robotics
+## Problem Statement
+## Summary
+## Challenges
+## System Description and Algorithm
+## Execution Instructions
+## Conclusion
