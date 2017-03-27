@@ -12,9 +12,10 @@ The Easter Egg Hunt challenge is divided into the following sequential steps, ea
 - Terminate by providing a display of the number of eggs detected per color, and the final location of the robot WRT to the Alvar Tag.
 
 From this task description it is clear that we have two distinct sets of goals to be met here. 
-- *Navigational goals*:
-- *Image Processing goals*:
-## Challenges
+- **Navigational goals**: Create a psuedo-random walk process that will save locations of the Easter bunnies as they're detected, and then navigate to the first bunny it saw, save the map, pass its location (the first Easter bunny) to the localization algorithm, and terminate. Then start patrolling between waypoints.
+- **Image Processing goals**: Create a pattern recognition program to detect an Alvar Tag, and to save a location when an Alvar tag is detected. Also create a shape recognition program to isolate and count easter eggs from the background data.
+-**Integration Goals**: Define distinct states for each action the robot has to follow based on the data it recieves, and thus create a state machine that implements the decision tree to be followed by the robot.
 ## System Description and Algorithm
+## Challenges
 ## Execution Instructions
 ## Conclusion
