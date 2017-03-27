@@ -12,8 +12,8 @@ The Easter Egg Hunt challenge is divided into the following sequential steps, ea
 - Terminate by providing a display of the number of eggs detected per color, and the final location of the robot WRT to the Alvar Tag.
 
 From this task description it is clear that we have two distinct sets of goals to be met here. 
-- * Navigational goals *:
-- * Image Processing goals *:
+- *Navigational goals*:
+- *Image Processing goals*:
 ## Challenges
 ## System Description and Algorithm
 ## Execution Instructions
