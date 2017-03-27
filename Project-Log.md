@@ -1,3 +1,4 @@
+# [Project Design Document](https://docs.google.com/a/mtu.edu/document/d/1Y0g1HWkDrIogvq97kisiPD0x5u95GusBKP44c_I_bgc/edit?usp=sharing)
 # Week 1 (3/26)
 ### Tasks
 - Aswin: Finish SMACH tutorials and implement a state machine that switches surface level dummy states and sets rosparams. Make a flowchart showcasing the decision tree to be followed by the bot to make choices based on external inputs. Update Wiki to include more detail about initial solution approach. Maintain the design document.
