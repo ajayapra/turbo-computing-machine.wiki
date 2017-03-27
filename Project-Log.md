@@ -1,6 +1,6 @@
 # Week 1 (3/26)
 ### Tasks
-- Aswin: Finish SMACH tutorials and implement a state machine that switches surface level dummy states and sets rosparams
+- Aswin: Finish SMACH tutorials and implement a state machine that switches surface level dummy states and sets rosparams. Make a flowchart showcasing the decision tree to be followed by the bot to make choices based on external inputs. Update Wiki to include more detail about initial solution approach. Maintain the design document.
 - Prithvi: Create image recognition programs for shape detection (egg) and alvar pattern detection (Check this out: http://wiki.ros.org/ar_track_alvar). Take a set of 5 unique Alvar codes that will be used by the node to compare the code that it sees against, and then publish the central pixel location, which can then be used to position the robot. For the eggs, detect shape, then detect color shade as a subset of 7 colors, and use it to increment a counter. Use the picture on Canvas for the project description to test this.
 - Roger: Modify existing random movement code to include coordinate save on key-press, and to terminate movement, exit clean, and save the map on another keypress. Keep track of topic names you use, so that we can swap out the same topic for the joystick in the end. (TIP: Leverage and tune the random walk code designed by Ian's team for Project 5, since I think it also involves a level of velocity scaling depending on the openness of the space it encounters)
 
