@@ -16,6 +16,8 @@ From this task description it is clear that we have two distinct sets of goals t
 - **Image Processing goals**: Create a pattern recognition program to detect an Alvar Tag, and to save a location when an Alvar tag is detected. Also create a shape recognition program to isolate and count easter eggs from the background data.
 - **Integration Goals**: Define distinct states for each action the robot has to follow based on the data it recieves, and thus create a state machine that implements the decision tree to be followed by the robot.
 ## System Description and Algorithm
+Given below is the high level flowchart of the algorithm being used to solve this problem.
+
 ![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/flowchart.PNG?raw=true)
 ## Challenges
 ## Execution Instructions
