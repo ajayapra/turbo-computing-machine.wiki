@@ -8,7 +8,7 @@
 NOTE: Update all topic, rosparam, and message names you use in the design document, with a brief writeup of what it contains and what it is being used for. 
 
 ### Results
-- Flowchart has been made. Project plan to be update soon with the states and the description in the new flowchart.
+- Flowchart has been made. Project plan to be updated soon with the states and the description in the new flowchart.
 # Week 2 (4/2)
 # Week 3 (4/9)
 # Week 4 (4/16)
