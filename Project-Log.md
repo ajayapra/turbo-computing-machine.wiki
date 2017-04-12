@@ -8,8 +8,14 @@
 NOTE: Update all topic, rosparam, and message names you use in the design document, with a brief writeup of what it contains and what it is being used for. 
 
 ### Results
-- Flowchart has been made. Project plan to be updated soon with the states and the description in the new flowchart.
+- Flowchart has been made. Project plan to be updated soon with the states and the description in the new flowchart. Initial image processing and movement algorithms developed. 
+
 # Week 2 (4/2)
+- Tasks from week 1 spilled on to Week 2. Due to exams and other commitments, the team couldn't meet for a week. 
 # Week 3 (4/9)
+- Debugging issues from Week 2, and getting something to work on the Jackal.
+### Challenges
+- Getting a waypoint out in realtime while navigating.
+- Detecting eggs only, and not bunny feet.
 # Week 4 (4/16)
 # Week 5 (4/23)
