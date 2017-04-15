@@ -28,7 +28,17 @@ The goal of the mapping state is to map the area, and get the locations of the E
 - Once an Easter bunny is seen, save its location to be used in the future for navigation
 - An emergency stop button needs to be implemented to halt the experiment, in case something goes wrong.
 These functions are then mapped to the following states inside the mapping state machine
-#### RANDOM_MOVE
+#### RANDOM MOVE
+The random motion which forms the basis of our mapping algorithm is carried out in this state. As soon as the mapping state machine comes active, this is the default state it goes to. In this state, the robot does a pseudo-random walk, based on the laserscan data obtained from the LIDAR. If an obstacle is detected, the robot rotates till its path is clear, and then moves forward. The LIDAR data is also used to get a basic knowledge of the surroundings, to distinguish between empty corridors/open spaces and walled spaces, so that the robot can traverse these open spaces faster, thus reducing mapping time. A kill and stop switch is also built into the state, the kill switch terminates mapping, and the stop switch stops movement for as long as it is pressed. This state also checks how close the robot is to an ALVAR tag, and if it is close enough, then it moves to the next state.
+
+#### GET WAYPOINT
+Here the robot detects the ALVAR tag. positions itself close to it, reads the tag content, and saves the robot's location along with the alvar tag data that was read.
+
+#### CHECK WAYPOINT
+This state checks if the ALVAR tag the robot is looking at is not referencing a waypoint/location that has already been saved before. If this check is passed, the new wayoint is saved, and if it is not, then, the waypoint is discarded. Also, this state turns the robot around by 180 degrees (so that it'll not detect the same waypoint immediately again).
+
+#### TERMINATE MAPPING
+This state terminates the mapping state machine. It launches the patrolling state machine, passes the final location of the robot, and the map data, to the AMCL nodes, and starts the patrolling state machine.
 ## Challenges
 ## Execution Instructions
 ## Conclusion
