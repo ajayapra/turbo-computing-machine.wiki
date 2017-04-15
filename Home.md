@@ -39,6 +39,7 @@ This state checks if the ALVAR tag the robot is looking at is not referencing a 
 
 - #### TERMINATE MAPPING
 This state terminates the mapping state machine. It launches the patrolling state machine, passes the final location of the robot, and the map data, to the AMCL node, saves the desired way points into a .YAML file,  and starts the patrolling state machine.
+
 ### PATROLLING
 - #### PROWL
 - #### CLICK PICTURE
