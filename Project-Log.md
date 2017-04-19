@@ -8,14 +8,23 @@
 NOTE: Update all topic, rosparam, and message names you use in the design document, with a brief writeup of what it contains and what it is being used for. 
 
 ### Results
-- Flowchart has been made. Project plan to be updated soon with the states and the description in the new flowchart. Initial image processing and movement algorithms developed. 
+- Flowchart has been made. Project plan to be updated soon with the states and the description in the new flowchart. Initial image processing and movement algorithms developed. SMACH tutorials have been done. Also, initial mapping and navigational algorithms were developed
 
 # Week 2 (4/2)
-- Tasks from week 1 spilled on to Week 2. Due to exams and other commitments, the team couldn't meet for a week. 
+- Tasks from week 1 spilled on to Week 2. Due to exams and other commitments, the team couldn't meet for a week. However progress was being made on modifying the egg detection and movement algorithms to work with each other.
+ 
 # Week 3 (4/9)
-- Debugging issues from Week 2, and getting something to work on the Jackal.
+- Debugging issues from Week 2, and getting something to work on the Jackal. Other subjects piled up exams and projects this week, so, we could not dedicate as much time as we liked on this project.  
+
+### Results
+- Major breakthorugh in getting the full navigational stack to work in Gazebo.
+- Alvar tag detection is buggy on the jackal, mostly owing to missing packages
+- SMACH implementation remains
+ 
+# Week 4 (4/16)
+- Convert all code into final SMACH by Friday. Test the algorithm on Saturday and sunday, to tune and iron out bugs. Hopefully, get to final build state by monday.
+
 ### Challenges
 - Getting a waypoint out in realtime while navigating.
 - Detecting eggs only, and not bunny feet.
-# Week 4 (4/16)
-# Week 5 (4/23)
+- Getting ALVAR to work on the Jackal
