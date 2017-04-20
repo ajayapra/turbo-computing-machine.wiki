@@ -22,7 +22,7 @@ Given below is the high level flowchart of the algorithm being used to solve thi
 
 At the core of the egg hunting robot, is a state machine, with two distinct states, one for mapping and finding the locations of the Easter bunnies by tracking ALVAR tags, and another for patrolling the map, using the bunnies for way-points, and counting the eggs, returning a final egg count, classified by color, in the end. 
  
-### Mapping
+### MAPPING
 The goal of the mapping state is to map the area, and get the locations of the Easter bunnies with respect to the map. To achieve this task, the mapping state carries out the following functions.
 - Carry out a random walk, while avoiding obstacles, and collisions
 - Once an Easter bunny is seen, save its location to be used in the future for navigation
