@@ -24,6 +24,10 @@ NOTE: Update all topic, rosparam, and message names you use in the design docume
 # Week 4 (4/16)
 - Convert all code into final SMACH by Friday. Test the algorithm on Saturday and sunday, to tune and iron out bugs. Hopefully, get to final build state by monday.
 
+### Results
+- Navigation works flawlessly. Visualization of waypoint save and navigation (for debug purposes) carried out using Rviz
+- Egg Detection works fine.
+- Started work on ALVAR, hopefully it'll be finished and integrated by Friday night.
 ### Challenges
 - Getting a waypoint out in realtime while navigating.
 - Detecting eggs only, and not bunny feet.
