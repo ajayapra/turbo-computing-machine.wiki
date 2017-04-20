@@ -50,6 +50,12 @@ Once the waypoint is reached, the robot will find itself facing the bunny, since
 Here an image processing algorithm parses the image, and detects the number of eggs in the bunny's basket. A running counter keeps track of the number of colored Easter eggs encountered, and counts them by color. Once the counting is done, the state switches back to the PROWL state, so that the robot can move to the next bunny.
 - #### TERMINATE PATROLLING
 Cleanly exits the program once all waypints are covered, or the emergency stop button is encountered. Shows a count of all eggs by color, and the present location of the robot, which is defined by the alvar tag held by the bunny closest to the robot.
+
+### Topics used
+- **action_input** - General topic that handles all human input (keyboard/bluetooth controller) to the robot. Can be used to start nodes, switch from mapping to patrolling, and to halt robot motion while mapping. 
+
+### Params used
+- **/navigation/waypoints** - Used to store bunny locations as waypoints as they're uncovered in the map.
 ## Challenges
 ## Execution Instructions
 ## Conclusion
