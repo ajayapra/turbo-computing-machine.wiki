@@ -70,9 +70,9 @@ Thus on launch, we bring up the following nodes in our launch file
 - **keyboard_pub.py** - (Optional) Keyboard input for debugging
 - **bluetooth_pub.py** - Converts the bluetooth controller inputs into keystrokes for publishing to *action_input*
 - **alvar.launch** - To enable alvar tag detection
-- **alvar_pub.py** - Converts alvar inputs into keystrokes, and publishes the alvar number to a separate topic, which will be subscribed to in *get_waypoint* to save the alvar number.
+- **alvar_pub.py** - Converts alvar inputs into keystrokes, and publishes the alvar number to a separate topic, which will be subscribed to in *GET_WAYPOINT* to save the alvar number.
 
-On reaching the *TERMINATE* state of the mapping state machine, we launch the following nodes before killing the mapping state machine/node
+On reaching the *TERMINATE_MAPPING* state of the mapping state machine, we launch the following nodes before killing the mapping state machine/node
 
 - **map_saver** - Saves the map obtained from the last run of mapping, to be passed to the map_server node of amcl
 - **patrolling.py** - Launches the **PATROLLING** state machine
