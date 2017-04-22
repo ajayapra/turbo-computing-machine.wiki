@@ -52,10 +52,33 @@ Here an image processing algorithm parses the image, and detects the number of e
 Cleanly exits the program once all waypints are covered, or the emergency stop button is encountered. Shows a count of all eggs by color, and the present location of the robot, which is defined by the alvar tag held by the bunny closest to the robot.
 
 ### Topics used
-- **action_input** - General topic that handles all human input (keyboard/bluetooth controller) to the robot. Can be used to start nodes, switch from mapping to patrolling, and to halt robot motion while mapping. 
+- *action_input* - General topic that handles all human input (keyboard/bluetooth controller) to the robot. Can be used to start nodes, switch from mapping to patrolling, and to halt robot motion while mapping. 
 
 ### Params used
-- **/navigation/waypoints** - Used to store bunny locations as waypoints as they're uncovered in the map.
+- */navigation/waypoints* - Used to store bunny locations as waypoints as they're uncovered in the map.
+
+## Implementation
+We have implemented our state machine for achieving these tasks as two python files, with two separate state machines in them. 
+- **mapping.py**
+- **patrolling.py**
+
+Thus on launch, we bring up the following nodes in our launch file
+- **gmapping** - Custom tuned to provide reliable mapping
+- **sick-lms-wrapper** - For lidar input
+- **usb-cam** - For camera input
+- **mapping.py** - Launches the **MAPPING** state machine
+- **keyboard_pub.py** - (Optional) Keyboard input for debugging
+- **bluetooth_pub.py** - Converts the bluetooth controller inputs into keystrokes for publishing to */action_input*
+- **alvar.launch** - To enable alvar tag detection
+- **alvar_pub.py** - Converts alvar inputs into keystrokes, and publishes the alvar number to a separate topic, which will be subscribed to in *get_waypoint* to save the alvar number.
+
+On reaching the *TERMINATE* state of the mapping state machine, we launch the following nodes before killing the mapping state machine/node
+
+- **map_saver** - Saves the map obtained from the last run of mapping, to be passed to the map_server node of amcl
+- **patrolling.py** - Launches the **PATROLLING** state machine
+- **amcl** - Uses a launch file to pass the last saved map to the node. The final position of the robot is passed as the initial position argument to the launch file.  
+- **move_base** - Used for path planning while navigating
+
 ## Challenges
 ## Execution Instructions
 ## Conclusion
