@@ -63,8 +63,8 @@ We have implemented our state machine for achieving these tasks as two python fi
 - **patrolling.py**
 
 Thus on launch, we bring up the following nodes in our launch file
-- **gmapping** - Custom tuned to provide reliable mapping
-- **sick-lms-wrapper** - For lidar input
+- **gmapping** - Tuned by editing launch file params to provide reliable mapping
+- **sick-lms-wrapper** - For LiDAR input
 - **usb-cam** - For camera input
 - **mapping.py** - Launches the **MAPPING** state machine
 - **keyboard_pub.py** - (Optional) Keyboard input for debugging
