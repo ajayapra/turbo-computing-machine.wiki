@@ -68,7 +68,7 @@ Thus on launch, we bring up the following nodes in our launch file
 - **usb-cam** - For camera input
 - **mapping.py** - Launches the **MAPPING** state machine
 - **keyboard_pub.py** - (Optional) Keyboard input for debugging
-- **bluetooth_pub.py** - Converts the bluetooth controller inputs into keystrokes for publishing to */action_input*
+- **bluetooth_pub.py** - Converts the bluetooth controller inputs into keystrokes for publishing to *action_input*
 - **alvar.launch** - To enable alvar tag detection
 - **alvar_pub.py** - Converts alvar inputs into keystrokes, and publishes the alvar number to a separate topic, which will be subscribed to in *get_waypoint* to save the alvar number.
 
