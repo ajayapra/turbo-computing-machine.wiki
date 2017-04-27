@@ -18,7 +18,7 @@ From this task description it is clear that we have three distinct sets of goals
 ## System Description and Algorithm
 Given below is the high level flowchart of the algorithm being used to solve this problem.
 
-![Flowchart](turbo-computing-machine/flowchart.jpg)
+![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/flowchart.jpg)
 
 At the core of the egg hunting robot, is a state machine, with two distinct states, one for mapping and finding the locations of the Easter bunnies by tracking ALVAR tags, and another for patrolling the map, using the bunnies for way-points, and counting the eggs, returning a final egg count, classified by color, in the end. 
  
