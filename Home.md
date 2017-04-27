@@ -98,6 +98,9 @@ To view the robot creating waypoints in rviz, after running *final.launch*, sour
     roslaunch test_build rviz_custom.launch
 
 ## Results
+The cal.yml file which is used for calibrating the PS3 camera is obtained by using the camera_calibration_parsers package. The calibration is done by connecting the PS3 camera to the laptop and using the camera_calibration package. The results shown in the image below are converted to the .yml file.
 ![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/calibration.png?raw=true)
+
+Below is one of the output maps of the given arena in the final competition. The blue arrows represent the orientation the jackal was in when it detected the ALVAR markers on the bunnies. The points where the arrows are thrown are the waypoints of the jackal. The jackal, after finding all the bunnies, comes back to the starting point and searches for the given tag in the arena using these waypoints and markers. The larger circles represent the drums in the arena. The smaller circles (sort of) represent the bunnies, as they were placed on cylindrical buckets. 
 ![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/Screenshot%20from%202017-04-26%2017:03:17.png?raw=true)
 
