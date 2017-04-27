@@ -80,7 +80,12 @@ On reaching the *TERMINATE_MAPPING* state of the mapping state machine, we launc
 - **move_base** - Used for path planning while navigating
 
 ## Challenges
-We faced a lot of challenges during the course of this project, 
+We faced a lot of challenges during the course of this project, some of the prominent ones were:
+- **URDF Issues**: We had a lot of trouble getting our URDF implementations (sourced from project 5) for the LiDAR to work on the Jackal. After a lot of failed testing, we decided to start from scratch and implemented a ful blown XACRO implementation of our LiDAR model. This XACRO generates a URDF which loads our configuration into the /robot_state_publisher every time it is invoked via launch file, thus avoiding debilitating kernel crash issues that are caused by badly formed URDFs
+- **/use_sim_time**: Possibly the biggest challenge we ever faced in implementing this project, and one that took two days of debugging to figure out, the */use_sim_time* param was set in our Jackal, for reasons unknown to us. We tried tracking it down to the launch file that set the param, but that search proved unsuccessful. The */use_sim_time* param forces rospy to use simulated time, which, since it does not exist while running programs realtime on the jackal, then causes all rospy.Rate.sleep() to block execution without throwing an error or a traceback. The absence of a traceback or program termination made us suspect that our node was not working as it should be, but no amount of debugging could fix it, until we realized what the true issue was
+- **Camera Calibration issues**: We had issues performing the camera calibration routine, which was required for the ALVAR library to start tracking ALVAR tags. Since the ALVAR detection algorithms have inconsistent tracking to begin with, we doubted if it was incorrect calibration that was causing the Jackal to not track ALVAR tags. It took us a lot of tries to get the calibration just right and running.
+- **Bad localization filters**: The navigation nodes suffered from a variety of issues due to bad localization filters, which usually place the jackal at a point in space above or below the z plane where it is supposed to be at.
+
 ## Execution Instructions
 To run the project, source the repository on the jackal, delete the build and devel folders in catkin_ws and run a catkin_make. Once that is done, run
 
@@ -92,6 +97,4 @@ To view the robot creating waypoints in rviz, after running *final.launch*, sour
 
     roslaunch test_build rviz_custom.launch
 
-## Results
-![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/Screenshot%20from%202017-04-26%2017:03:17.png?raw=true)
-![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/calibration.png?raw=true)
+## Conclusion
