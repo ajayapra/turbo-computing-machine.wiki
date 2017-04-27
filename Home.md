@@ -41,15 +41,15 @@ This state checks if the ALVAR tag the robot is looking at is not referencing a 
 This state terminates the mapping state machine. It launches the patrolling state machine, passes the final location of the robot, and the map data, to the AMCL node, saves the desired way points into a .YAML file,  and starts the patrolling state machine.
 
 ### PATROLLING
-This state machine is called by the Mapping state machine in its termination sequence. The input data to this state machine includes the rosparam where we saved the waypoints obtained from the first mapping run, and the map itself.
+This state machine is called by the Mapping state machine in its termination sequence. The input data to this state machine includes the rosparam where we saved the waypoints obtained from the first mapping run, and the map itself. 
 - #### PROWL
-This state is the default state for the patrolling state machine. In this state the waypoints rosparam is read, and converted to MoveBaseGoals. As a goal is set, it is pushed off the top of the waypoint stack. The MoveBaseGoal is set, and the MoveBaseActionClient is initialized to start moving towards the waypoint. Once the waypoint is reached, states are switched. This state also includes an emergency stop buton, to stop patrolling if required. 
-- #### CLICK PICTURE
-Once the waypoint is reached, the robot will find itself facing the bunny, since the goal pose is designed in this way from the mapping state machine. The robot then takes a picture of the bunny with the basket of eggs and moves on to the next state. 
+In this state the saved waypoints rosparam is read, and converted to MoveBaseGoals. As a goal is set, it is pushed off the top of the waypoint stack. The MoveBaseGoal is set, and the MoveBaseActionClient is initialized to start moving towards the waypoint, Once the waypoint is reached, states are switched. This state also includes an emergency start/stop button, to stop/resume patrolling if required. 
+- #### GET ALVAR
+This state is the default state for the patrolling state machine. The Get Alvar state initially looks for an Alvar tag at the starting point to acquire its associated number to navigate to the easter bunny with the same alvar number that it detected in the mapping state. to cunt its eggs. Once the waypoint is reached, the robot will find itself facing the bunny, since the goal pose is designed in this way from the mapping state machine. The robot then takes a picture of the bunny with the basket of eggs and moves on to the next state. 
 - #### DETECT EGGS
-Here an image processing algorithm parses the image, and detects the number of eggs in the bunny's basket. A running counter keeps track of the number of colored Easter eggs encountered, and counts them by color. Once the counting is done, the state switches back to the PROWL state, so that the robot can move to the next bunny.
+Once the Jackal reaches the target waypoint to count the eggs in the basket, it performs a routine to inch closer towards the bunny while being mindful of its obstacles. The detect eggs state involves an image processing algorithm that parses the image, and detects the number of eggs in the bunny's basket. A running counter keeps track of the number of colored Easter eggs encountered, and counts them by color. Once the counting is done, the state switches back to the starting waypoint through the PROWL state.
 - #### TERMINATE PATROLLING
-Cleanly exits the program once all waypints are covered, or the emergency stop button is encountered. Shows a count of all eggs by color, and the present location of the robot, which is defined by the alvar tag held by the bunny closest to the robot.
+Cleanly exits all thhe node once the target waypoint is covered, or the emergency stop button is encountered. Shows a count of all eggs by color, and the present location of the robot, which is defined by the alvar tag held by the bunny closest to the robot.
 
 ### Topics used
 - *action_input* - General topic that handles all human input (keyboard/bluetooth controller) to the robot. Can be used to start nodes, switch from mapping to patrolling, and to halt robot motion while mapping. 
