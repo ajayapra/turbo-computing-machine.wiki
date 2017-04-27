@@ -80,5 +80,16 @@ On reaching the *TERMINATE_MAPPING* state of the mapping state machine, we launc
 - **move_base** - Used for path planning while navigating
 
 ## Challenges
+We faced a lot of challenges during the course of this project, 
 ## Execution Instructions
+To run the project, source the repository on the jackal, delete the build and devel folders in catkin_ws and run a catkin_make. Once that is done, run
+
+    roslaunch test_build final.launch
+
+to launch the mapping node. The mapping node will terminate into patrolling automatically once the 3 bunnies are found, and the robot has seen the home alvar tag.
+
+To view the robot creating waypoints in rviz, after running *final.launch*, source the remote_jackal.sh script on the local machine, and then run
+
+    roslaunch test_build rviz_custom.launch
+
 ## Conclusion
