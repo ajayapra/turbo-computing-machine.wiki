@@ -92,4 +92,6 @@ To view the robot creating waypoints in rviz, after running *final.launch*, sour
 
     roslaunch test_build rviz_custom.launch
 
-## Conclusion
+## Results
+![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/Screenshot%20from%202017-04-26%2017:03:17.png?raw=true)
+![Flowchart](https://github.com/ajayapra/turbo-computing-machine/blob/master/calibration.png?raw=true)
