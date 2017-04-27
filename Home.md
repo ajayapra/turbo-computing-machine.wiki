@@ -91,7 +91,7 @@ To run the project, source the repository on the jackal, delete the build and de
 
     roslaunch test_build final.launch
 
-to launch the mapping node. The mapping node will terminate into patrolling automatically once the 3 bunnies are found, and the robot has seen the home alvar tag.
+to launch the mapping node. The mapping node will terminate into patrolling automatically once the 3 bunnies are found, and the robot has seen the home alvar tag. As of now, this functionality needs a bit of debugging, but we'll be fixing it soon. The mapping node works flawlessly, which demonstrates the bunny tracking functionality, estimating and caching the pose of the robot as it first sees the bunny.
 
 To view the robot creating waypoints in rviz, after running *final.launch*, source the remote_jackal.sh script on the local machine, and then run
 
